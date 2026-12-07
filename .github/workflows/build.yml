@@ -55,6 +55,7 @@ jobs:
           node tests/native-storage.mjs
           node tests/native-import.mjs
           node tests/index-cache.mjs
+          node tests/app-behavior.mjs
 
       - name: Build debug APK
         shell: bash
