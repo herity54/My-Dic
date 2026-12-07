@@ -53,6 +53,8 @@ jobs:
           cd "$RUNNER_TEMP/vazheyab-project"
           node tests/run.mjs
           node tests/native-storage.mjs
+          node tests/native-import.mjs
+          node tests/index-cache.mjs
 
       - name: Build debug APK
         shell: bash
